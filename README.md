@@ -8,9 +8,9 @@ What happens when the person asking for advice corrects a number? In the demo, a
 
 I tested retrieval separately. On 14 of 16 questions, a source I expected appeared in the first six results. I still have to check whether the passage supports the advice.
 
-### [FUTRSPORT](https://hendeaux.dev/work/futrsport) · Client work
+### [FUTRSPORT · Try PENTA](https://futrsport.com/products/the-futr-soccer) · Client work
 
-I built the Shopify storefront for PENTA, a training airbag for goalkeepers. When a coach changes colors, the photo, stock status and purchase controls need to agree. I tied all three to the selected Shopify variant. I also made the training videos editable so the team can replace a clip themselves.
+I built the Shopify storefront for PENTA, a training airbag for goalkeepers. Try switching from green to blue. The product photo changes, and the stock status and purchase controls follow the same selection. I tied all three to the selected Shopify variant. I also made the training videos editable so the team can replace a clip themselves. [How I built the storefront](https://hendeaux.dev/work/futrsport)
 
 ### Read the code
 
