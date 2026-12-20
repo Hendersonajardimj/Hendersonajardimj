@@ -1,10 +1,24 @@
 # Josh Henderson-Jardim
 
-I build tools for reading, learning, and practical workflows. My work includes web apps, native Mac apps, and integrations for small businesses. I develop with coding agents.
+I’m a software engineer in New York. I like working directly with the people who use what I build. I’m looking for full-time work in forward-deployed engineering, applied AI or full-stack product development.
 
-[Project stories and demos](https://hendeaux.dev/)
+### [Hormozi Advisor](https://hendeaux.dev/projects/hormozi-advisor#correction) · Independent AI prototype
 
-## Things I’m building
+What happens when the person asking for advice corrects a number? In the demo, a fictional gym owner changes the average membership from eight months to fourteen. You can see the calculation change, undo the correction and jump from a citation to the moment in the source video.
+
+I tested retrieval separately. On 14 of 16 questions, a source I expected appeared in the first six results. I still have to check whether the passage supports the advice.
+
+### [FUTRSPORT](https://hendeaux.dev/work/futrsport) · Client work
+
+I built the Shopify storefront for PENTA, a training airbag for goalkeepers. When a coach changes colors, the photo, stock status and purchase controls need to agree. I tied all three to the selected Shopify variant. I also made the training videos editable so the team can replace a clip themselves.
+
+### Read the code
+
+The client code stays private. For a public example of how I test software, see [how Read Along validates a narration package](https://github.com/Hendersonajardimj/readalong-core/blob/main/companion/ReadAlongKit/Sources/ReadAlongKit/ReadAlongBundle.swift) and [what happens if a file is missing or corrupted](https://github.com/Hendersonajardimj/readalong-core/blob/main/companion/ReadAlongKit/Tests/ReadAlongKitTests/ReadAlongBundleTests.swift).
+
+[More projects and demos](https://hendeaux.dev/)
+
+## Other projects
 
 ### Read Along
 
@@ -31,14 +45,6 @@ A browser experiment for understanding feedback control. Change target speed, lo
 It is a software simulation with ideal measurements, not a physical motor experiment. The public project includes the interactive lesson, model and tests.
 
 [MotorLab story](https://hendeaux.dev/projects/motorlab) · [Try the simulation](https://hendersonajardimj.github.io/motorlab/) · [Source](https://github.com/Hendersonajardimj/motorlab) · [Model](https://github.com/Hendersonajardimj/motorlab/blob/main/src/model.js) · [Tests](https://github.com/Hendersonajardimj/motorlab/tree/main/tests)
-
-## Selected client work
-
-- [Post Grad Project](https://hendeaux.dev/work/post-grad-project): coaching-call workflows and tools for reviewing video edits.
-- [King MLS](https://hendeaux.dev/work/king-mls): listing-data integration, a client’s property-ranking rules, and Google Sheets output.
-- [FUTRSPORT](https://hendeaux.dev/work/futrsport): a custom Shopify storefront theme built on Dawn.
-
-These links lead to public project stories. Client code and data stay private.
 
 ## Working with agents
 
