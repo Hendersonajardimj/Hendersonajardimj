@@ -1,12 +1,12 @@
 # Josh Henderson-Jardim
 
-I’m a software engineer in New York. I like working directly with the people who use what I build. I’m looking for full-time work in forward-deployed engineering, applied AI or full-stack product development.
+I’m a software engineer based in New York. Through Hendeaux, I build full-stack software for clients and develop applied AI products of my own. I’m looking for a full-time engineering role.
 
-### [Hormozi Advisor](https://hendeaux.dev/projects/hormozi-advisor#correction) · Independent AI prototype
+### [Hormozi Advisor](https://hendeaux.dev/projects/hormozi-advisor#correction) · AI research and decision-support application
 
 What happens when the person asking for advice corrects a number? In the demo, a fictional gym owner changes the average membership from eight months to fourteen. You can see the calculation change, undo the correction and jump from a citation to the moment in the source video.
 
-I tested retrieval separately. On 14 of 16 questions, a source I expected appeared in the first six results. I still have to check whether the passage supports the advice.
+I built the chatbot with React, TypeScript and a streaming Node.js API. The Python retrieval pipeline combines keyword search and vector embeddings. Moving the SQLite FTS5 index into memory cut median search time from 8.5 seconds to under half a second on repeat benchmarks. The chatbot is invite-only. The public case study lets you try the calculation and inspect the sources.
 
 ### [FUTRSPORT · Try PENTA](https://futrsport.com/products/the-futr-soccer) · Client work
 
